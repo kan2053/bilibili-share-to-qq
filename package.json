@@ -1,6 +1,6 @@
 {
   "name": "bilibili-share-to-qq",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "private": true,
   "description": "在 B 站视频页把视频以卡片形式分享到 QQ 的 Chromium 扩展（MV3）",
   "scripts": {
@@ -12,4 +12,3 @@
     "node": ">=18"
   }
 }
-
